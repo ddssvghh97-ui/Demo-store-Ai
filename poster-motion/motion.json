@@ -1,0 +1,375 @@
+{
+  "purpose": "Proposed Demo Store adaptation. Keyframes are estimates, not extracted project data.",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "duration": 15.125,
+  "units": "Absolute seconds. Each key = [time, anchor x as % width, anchor y as % height, scale % of fitted asset]. End exclusive. Center anchor unless specified.",
+  "ease": [
+    0.22,
+    1,
+    0.36,
+    1
+  ],
+  "secondary": [
+    {
+      "at": 9.53,
+      "until": 10.52,
+      "lines": [
+        "من اليد",
+        "للعجلات"
+      ]
+    },
+    {
+      "at": 11.85,
+      "until": 13.06,
+      "lines": [
+        "راسلينا بكلمة",
+        "عربة"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0,
+      "end": 1.45,
+      "id": "load",
+      "bg": "light",
+      "lead": "كل هالعربات",
+      "hero": "ومحتارة؟",
+      "leadAt": 0.52,
+      "heroAt": 0.76,
+      "keys": [
+        [
+          0,
+          39,
+          95,
+          100
+        ],
+        [
+          0.72,
+          39,
+          53,
+          100
+        ],
+        [
+          1.2,
+          41,
+          49,
+          100
+        ],
+        [
+          1.44,
+          65,
+          46,
+          100
+        ]
+      ],
+      "action": "disc rises 65% of subject travel, dotted ring behind, exit right"
+    },
+    {
+      "start": 1.45,
+      "end": 3,
+      "id": "choice",
+      "bg": "light",
+      "lead": "بلّشي",
+      "hero": "بسؤال",
+      "leadAt": 1.9,
+      "heroAt": 2.12,
+      "keys": [
+        [
+          1.45,
+          -20,
+          58,
+          100
+        ],
+        [
+          1.62,
+          19,
+          58,
+          100
+        ],
+        [
+          2.42,
+          42,
+          58,
+          100
+        ],
+        [
+          2.75,
+          45,
+          56,
+          100
+        ],
+        [
+          2.98,
+          47,
+          25,
+          100
+        ]
+      ],
+      "action": "outlined rectangle follows at 55%, oversized blurred word rises from bottom at 2.8"
+    },
+    {
+      "start": 3,
+      "end": 4.48,
+      "id": "focus",
+      "bg": "black",
+      "lead": "وين أكثر شي",
+      "hero": "تروحين؟",
+      "leadAt": 3.29,
+      "heroAt": 3.48,
+      "keys": [
+        [
+          3,
+          0,
+          117,
+          100
+        ],
+        [
+          3.9,
+          0,
+          88,
+          100
+        ],
+        [
+          4.28,
+          -45,
+          126,
+          155
+        ]
+      ],
+      "action": "circle lower left, scale text group 100 to 145 to 420 percent at 3.91,4.29,4.46"
+    },
+    {
+      "start": 4.48,
+      "end": 5.77,
+      "id": "platform",
+      "bg": "light",
+      "lead": "بمشاويرچ",
+      "hero": "اليومية؟",
+      "leadAt": 4.52,
+      "heroAt": 4.68,
+      "keys": [
+        [
+          4.48,
+          51,
+          51,
+          100
+        ],
+        [
+          5.39,
+          51,
+          51,
+          128
+        ],
+        [
+          5.73,
+          32,
+          51,
+          139
+        ]
+      ],
+      "action": "keep vertical guides still, remove title before exit"
+    },
+    {
+      "start": 5.77,
+      "end": 7.18,
+      "id": "pair-a",
+      "bg": "gray",
+      "lead": "لو",
+      "hero": "بالسفر؟",
+      "leadAt": 6.04,
+      "heroAt": 6.29,
+      "keys": [
+        [
+          5.77,
+          78,
+          66,
+          100
+        ],
+        [
+          6.14,
+          49,
+          66,
+          100
+        ],
+        [
+          6.82,
+          43,
+          66,
+          100
+        ],
+        [
+          7.16,
+          91,
+          66,
+          100
+        ]
+      ],
+      "action": "two cutouts in front of one disc, whip right"
+    },
+    {
+      "start": 7.18,
+      "end": 8.83,
+      "id": "pair-b",
+      "bg": "gray",
+      "lead": "للسفر",
+      "hero": "الخفيفة",
+      "leadAt": 7.47,
+      "heroAt": 7.73,
+      "keys": [
+        [
+          7.18,
+          115,
+          65,
+          100
+        ],
+        [
+          7.52,
+          81,
+          65,
+          100
+        ],
+        [
+          7.86,
+          64,
+          65,
+          100
+        ],
+        [
+          8.81,
+          48,
+          65,
+          100
+        ]
+      ],
+      "action": "red disc repeated, slow lateral drift left"
+    },
+    {
+      "start": 8.83,
+      "end": 10.56,
+      "id": "detail",
+      "bg": "black",
+      "lead": "شوفي",
+      "hero": "التفاصيل",
+      "leadAt": 8.84,
+      "heroAt": 8.94,
+      "keys": [
+        [
+          8.83,
+          50,
+          100,
+          100
+        ],
+        [
+          9.4,
+          50,
+          74,
+          100
+        ],
+        [
+          9.58,
+          39,
+          57,
+          211
+        ],
+        [
+          10.12,
+          36,
+          45,
+          225
+        ],
+        [
+          10.54,
+          10,
+          40,
+          225
+        ]
+      ],
+      "action": "anchor detail on right wheel, second caption at 9.53, foreground crosses caption after reading"
+    },
+    {
+      "start": 10.56,
+      "end": 13.06,
+      "id": "profile",
+      "bg": "black",
+      "lead": "واختاري",
+      "hero": "اللي يناسبچ",
+      "leadAt": 10.61,
+      "heroAt": 10.84,
+      "keys": [
+        [
+          10.56,
+          105,
+          64,
+          100
+        ],
+        [
+          10.99,
+          57,
+          64,
+          100
+        ],
+        [
+          11.33,
+          49,
+          64,
+          100
+        ],
+        [
+          11.97,
+          7,
+          61,
+          140
+        ],
+        [
+          13.05,
+          -6,
+          60,
+          150
+        ]
+      ],
+      "action": "giant dark type behind, replace heading at 11.85 with right aligned message in negative space"
+    },
+    {
+      "start": 13.06,
+      "end": 15.125,
+      "id": "signature",
+      "bg": "black",
+      "lead": "",
+      "hero": "DEMO STORE",
+      "leadAt": 13.06,
+      "heroAt": 13.06,
+      "keys": [
+        [
+          13.06,
+          50,
+          43,
+          142
+        ],
+        [
+          13.5,
+          50,
+          44,
+          110
+        ],
+        [
+          13.92,
+          50,
+          45,
+          100
+        ],
+        [
+          15.125,
+          50,
+          45,
+          100
+        ]
+      ],
+      "action": "final width 50% of canvas, soft white glow, hold"
+    }
+  ]
+}
